@@ -1,0 +1,20 @@
+my_empty_list1 = []
+print(my_empty_list1)
+my_empty_list1.append ("10")
+my_empty_list1.append ("20")
+my_empty_list1.append ("30")
+my_empty_list1.append ("40")
+print(my_empty_list1)
+my_empty_list1.insert(1,15)
+print(my_empty_list1)
+my_empty_list2 = [50,60,70]
+my_empty_list1.extend(my_empty_list2)
+print(my_empty_list1)
+my_empty_list1.remove(70)
+print(my_empty_list1)
+for i in range(len(my_empty_list1)):
+ my_empty_list1 [i]=int(my_empty_list1[i])
+my_empty_list1.sort()
+print(my_empty_list1)
+index_30 = my_empty_list1.index(30)
+print(f"The index of 30 is :{index_30}")
